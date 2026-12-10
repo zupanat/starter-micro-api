@@ -1,0 +1,8 @@
+{
+  "packageName": "com.supanat.bydhotspot",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://raw.githubusercontent.com/zupanat/starter-micro-api/byd-hotspot-auto-ota/ota/byd-hotspot-auto.apk",
+  "sha256": "dd4325dc205a7f0641b23f53ed220491509bda9bd4a4d78dbbdea47810239524",
+  "releaseNotes": "บังคับปิด hotspot เมื่อ Bluetooth BYD หลุด โดยไม่ขึ้นกับตารางเวลา"
+}
