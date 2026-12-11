@@ -1,8 +1,8 @@
 {
   "packageName": "com.supanat.bydhotspot",
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/zupanat/starter-micro-api/byd-hotspot-auto-ota/ota/byd-hotspot-auto.apk",
-  "sha256": "b8e8311333a59ba42c04f9323edbb09026d6d7b03eb521e45a722d586d5048b4",
-  "releaseNotes": "เพิ่ม Accessibility fallback เพื่อสั่งเปิดและปิด Hotspot ผ่าน Quick Settings บน Android 16"
+  "sha256": "fff27b4aeb8356c49592dd80b739acf650df284ceaa705fe9bfe780264b46b44",
+  "releaseNotes": "แก้ไขให้ปิด Hotspot เมื่อไม่พบ Bluetooth BYD แม้พลาดเหตุการณ์ตัดการเชื่อมต่อ และไม่ขึ้นกับตารางเวลา"
 }
